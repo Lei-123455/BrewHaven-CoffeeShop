@@ -1,0 +1,201 @@
+
+/* =============================== 
+   ROOT THEME COLORS 
+   =============================== */ 
+:root { 
+  --coffee-dark: #3e2723;     /* deep espresso */ 
+  --coffee-medium: #6d4c41;   /* mocha */ 
+  --coffee-light: #d7ccc8;    /* latte cream */ 
+  --coffee-accent: #ff9800;   /* caramel */ 
+  --coffee-bg: #fdfcfb;       /* off-white background */ 
+  --coffee-text: #4e342e;     /* rich brown text */ 
+  --coffee-shadow: rgba(62, 39, 35, 0.2); 
+  --coffee-font: 'Poppins', sans-serif; 
+} 
+ 
+/* =============================== 
+   GLOBAL RESET 
+   =============================== */ 
+body { 
+  margin: 0; 
+  padding: 0; 
+  font-family: var(--coffee-font); 
+  background-color: var(--coffee-bg); 
+  color: var(--coffee-text); 
+  line-height: 1.6; 
+} 
+ 
+h1, h2, h3, h4, h5 { 
+  font-weight: 700; 
+  color: var(--coffee-dark); 
+  letter-spacing: 1px; 
+} 
+ 
+a { 
+  text-decoration: none; 
+  color: var(--coffee-accent); 
+  transition: color 0.3s ease; 
+} 
+ 
+a:hover { 
+  color: var(--coffee-dark); 
+} 
+ 
+/* =============================== 
+   NAVBAR 
+   =============================== */ 
+.navbar { 
+  background: var(--coffee-dark) !important; 
+  padding: 0.8rem 1rem; 
+  box-shadow: 0 3px 10px var(--coffee-shadow); 
+} 
+ 
+.navbar-brand { 
+  font-weight: bold; 
+  color: var(--coffee-accent) !important; 
+  letter-spacing: 2px; 
+  font-size: 1.5rem; 
+} 
+ 
+.nav-link { 
+  color: var(--coffee-light) !important; 
+  font-weight: 500; 
+  margin-left: 10px; 
+  transition: 0.3s ease; 
+} 
+ 
+.nav-link:hover { 
+  color: var(--coffee-accent) !important; 
+  transform: scale(1.1); 
+} 
+ 
+/* =============================== 
+   HERO SECTIONS 
+   =============================== */ 
+.hero { 
+  min-height: 100vh; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  background-size: cover; 
+  background-position: center; 
+  text-align: center; 
+  color: white; 
+  position: relative; 
+} 
+ 
+.hero h1 { 
+  font-size: 3rem; 
+  color: #fff8e1; 
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6); 
+} 
+ 
+.hero .btn { 
+  margin-top: 20px; 
+  font-weight: bold; 
+  padding: 12px 30px; 
+  border-radius: 30px; 
+} 
+ 
+/* =============================== 
+   CARDS & SECTIONS 
+   =============================== */ 
+.card { 
+  border: none; 
+  border-radius: 15px; 
+  box-shadow: 0px 6px 15px var(--coffee-shadow); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+} 
+ 
+.card:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0px 10px 20px rgba(62, 39, 35, 0.3); 
+} 
+ 
+.card-title { 
+  color: var(--coffee-dark); 
+  font-weight: 600; 
+} 
+ 
+.badge { 
+  background: var(--coffee-accent) !important; 
+  font-size: 1rem; 
+  border-radius: 20px; 
+  padding: 5px 12px; 
+} 
+ 
+/* =============================== 
+   FORMS 
+   =============================== */ 
+.form-control { 
+  border-radius: 12px; 
+  border: 1px solid var(--coffee-light); 
+  padding: 12px; 
+  transition: all 0.3s ease; 
+} 
+ 
+.form-control:focus { 
+  border-color: var(--coffee-accent); 
+  box-shadow: 0 0 10px rgba(255, 152, 0, 0.3); 
+} 
+ 
+.btn-warning { 
+  background: var(--coffee-accent); 
+  border: none; 
+  font-weight: bold; 
+  border-radius: 25px; 
+  padding: 10px 20px; 
+  transition: 0.3s ease; 
+} 
+ 
+.btn-warning:hover { 
+  background: #e68a00; 
+  transform: scale(1.05); 
+} 
+ 
+/* =============================== 
+   TOAST NOTIFICATION 
+   =============================== */ 
+.toast { 
+  font-family: var(--coffee-font); 
+  font-size: 1rem; 
+  border-radius: 10px; 
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.25); 
+} 
+ 
+.text-bg-success { 
+  background-color: #28a745 !important; 
+} 
+ 
+.text-bg-danger { 
+  background-color: #dc3545 !important; 
+} 
+ 
+.text-bg-warning { 
+  background-color: var(--coffee-accent) !important; 
+  color: #fff !important; 
+} 
+ 
+/* =============================== 
+   FOOTER 
+   =============================== */ 
+footer { 
+  background: var(--coffee-dark); 
+  color: var(--coffee-light); 
+  padding: 2rem 0; 
+  margin-top: 50px; 
+} 
+ 
+footer h5 { 
+  font-weight: bold; 
+  color: var(--coffee-accent); 
+} 
+ 
+footer a { 
+  color: var(--coffee-light); 
+  transition: 0.3s ease; 
+} 
+ 
+footer a:hover { 
+  color: var(--coffee-accent); 
+} 
